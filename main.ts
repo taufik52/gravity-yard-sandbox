@@ -1,3 +1,10 @@
+// Gravity Yard — a 2D physics sandbox for the make.fun physics-sandbox bounty.
+// Build towers, bridges and machines from crates, beams, balls and wheels (matter.js),
+// then knock them down with the cannon, shake them with quake, or flip gravity and wind.
+// Toolbar: Block, Beam, Ball, Wheel, Cannon, Eraser. Keyboard + mouse, desktop browser.
+// The screenshots in screenshots/ are real renders of this game (Playwright, headless Chrome).
+// This file is the entrypoint: it copies game/ and screenshots/ to the output folder
+// and writes dossier.json with the vendored make.fun library.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
